@@ -9,8 +9,7 @@ import { getBreeds } from '../../../../utils/catFactsApi'
 import { describeBreed } from '../../../../utils/describeBreed'
 import CatFact from './CatFact'
 import '../../../../styles/ExplorePage.css'
-
-const SEARCH_RESULTS_PER_BATCH = 6
+import { SEARCH_RESULTS_PER_BATCH } from '../../../../utils/constants'
 
 function describeApiBreed(breed: ApiBreed) {
   return [
@@ -102,6 +101,12 @@ function ExplorePage() {
         <p className="explore-page__loading" role="status">
           <span className="explore-page__spinner" aria-hidden="true" />
           Loading breeds…
+        </p>
+      )}
+
+      {status === 'error' && (
+        <p role="alert">
+          Breed data is unavailable right now. Please try again.
         </p>
       )}
 

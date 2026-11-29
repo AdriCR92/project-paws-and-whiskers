@@ -1,6 +1,5 @@
 import type { ApiBreed, BreedsPage, CatFactsPage } from '../types/types'
-
-const BREEDS_URL = "https://catfact.ninja/breeds";
+import { BREEDS_URL, FACTS_URL } from './constants';
 
 export async function getBreeds(): Promise<ApiBreed[]> {
   const breeds: ApiBreed[] = [];
@@ -23,7 +22,7 @@ export async function getBreeds(): Promise<ApiBreed[]> {
 }
 
 export async function getCatFact(signal: AbortSignal): Promise<string> {
-  const response = await fetch('https://catfact.ninja/facts', { signal });
+  const response = await fetch(FACTS_URL, { signal });
 
   if (!response.ok) {
     throw new Error(`Failed to load cat facts (${response.status}).`);

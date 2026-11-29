@@ -1,15 +1,15 @@
-import "../../styles/Main.css"
+import "../../../../styles/HomePage.css"
 import { Link } from "react-router-dom"
-import homeImage from "../../images/home-img.png"
-import pawIcon from "../../images/paw-icon.png"
-import quizIcon from "../../images/quiz-icon.png"
+import homeImage from "../../../../images/home-img.png"
+import pawIcon from "../../../../images/paw-icon.png"
+import quizIcon from "../../../../images/quiz-icon.png"
 
-function Main () {
+function HomePage () {
     return (
         <>
         <section className="home-page">
             <div className="home-page__content">
-                <h1 className="home-page__tittle">Find your kind of cat</h1>
+                <h1 className="home-page__title">Find your kind of cat</h1>
                 <p>Explore cat breeds and get to know their personalities, coats, and origins.</p>
                 <Link className="home-page__link" to="/explore">
                     Explore cats
@@ -51,4 +51,4 @@ function Main () {
         
     )
 }
-export default Main
+export default HomePage

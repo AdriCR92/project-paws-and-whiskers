@@ -20,6 +20,6 @@ export const breeds: readonly Breed[] = [
     id: 'british-shorthair',
     name: 'British Shorthair',
     description: 'A sturdy cat with a round face and a dense, plush coat.',
-    image: { src: britishPhoto, alt: 'Gray British shorthair cat siting close to a window.'},
+    image: { src: britishPhoto, alt: 'Gray British shorthair cat sitting close to a window.'},
   },
 ]

@@ -13,7 +13,7 @@
     padding: clamp(20px, 5vw, 48px);
 }
 
-.home-page__tittle {
+.home-page__title {
     margin: 0 0 16px;
     font: 700 clamp(2rem,5vw,3.75rem) / 1.05 Georgia, serif;
     color: inherit;

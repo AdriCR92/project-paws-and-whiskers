@@ -8,13 +8,12 @@ import htmlIcon from '../../../../images/HTML-icon.png'
 import typescript from '../../../../images/ts-icon.png'
 
 const technologies = [
-    { name: "CSS" , icon: cssIcon },
-    { name: "HTML" , icon: htmlIcon },
-    { name: "TypeScript", icon: typescript},
-    { name: "React" , icon: reactIcon },
-    { name: "Vite" , icon: viteIcon },
-    { name: "The Cat API" , icon: catApiIcon }
-    
+    { name: "CSS", icon: cssIcon },
+    { name: "HTML", icon: htmlIcon },
+    { name: "TypeScript", icon: typescript },
+    { name: "React", icon: reactIcon },
+    { name: "Vite", icon: viteIcon },
+    { name: "Cat Facts API", icon: catApiIcon },
 ]
 
 function AboutPage() {

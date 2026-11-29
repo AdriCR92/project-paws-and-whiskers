@@ -1,12 +1,7 @@
 import { useEffect, useRef } from 'react'
 import Popup from '../Popup'
 import '../../../../styles/ErrorPopup.css'
-
-type ErrorPopupProps = {
-  title: string
-  description?: string
-  onRetry: () => void
-}
+import type { ErrorPopupProps } from '../../../../types/types'
 
 export default function ErrorPopup({ title, description, onRetry }: ErrorPopupProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)

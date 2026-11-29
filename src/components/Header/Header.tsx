@@ -1,15 +1,15 @@
 import "../../styles/Header.css"
-import { NavLink } from "react-router-dom"
+import { Link, NavLink } from "react-router-dom"
 import pawLogo from "../../images/paws-logo.png"
 
 function Header() {
     return (
         <header className="header"> 
             <div className="header__inner">
-                <span className="header__brand">
+                <Link className="header__brand" to="/">
                     <img src={pawLogo} alt="" width={66} height={66} />   
                     Paws & Whiskers
-                </span>
+                </Link>
                 <nav aria-label="Main navigation">
                     <ul className="header__menu">
                         <li><NavLink to="/" end>Home</NavLink></li>

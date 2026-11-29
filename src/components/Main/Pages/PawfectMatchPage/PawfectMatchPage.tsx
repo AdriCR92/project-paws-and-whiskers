@@ -31,7 +31,7 @@ const questions = [
     },
 ] as const
 
-function MatchPage() {
+function PawfectMatchPage() {
     const [step, setStep] = useState(0)
     const [answers, setAnswers] = useState<QuizAnswers>({})
     const [result, setResult] = useState<MatchResult | null>(null)
@@ -99,7 +99,7 @@ function MatchPage() {
                                     name={question.id}
                                     value={option}
                                     checked={answers[question.id] === option}
-                                    onChange={() => setAnswers({ ...answers, [question.id]: option })}
+                                    onChange={() => setAnswers((current) => ({ ...current, [question.id]: option }))}
                                 />
                                 {option}
                             </label>
@@ -125,10 +125,20 @@ function MatchPage() {
                                 disabled={answers[question.id] === undefined || status === 'loading'}
                                 onClick={handleSeeMatch}
                             >
-                                <span role="status">{status === 'loading' ? 'Finding your match…' : 'See My Match'}</span>
+                                <span>{status === 'loading' ? 'Finding your match…' : 'See My Match'}</span>
                             </button>
                         )}
                     </div>
+                    <p role="status" className="visually-hidden">
+                        {status === 'loading' ? 'Finding your match…' : ''}
+                    </p>
+
+                    {status === 'error' && (
+                        <p role="alert">
+                            We couldn’t find your match. Your answers are saved for this attempt.
+                        </p>
+                    )}
+
                     {status === 'error' && (
                         <ErrorPopup
                             title="We couldn’t find your match"
@@ -144,4 +154,4 @@ function MatchPage() {
     )
 }
 
-export default MatchPage
+export default PawfectMatchPage

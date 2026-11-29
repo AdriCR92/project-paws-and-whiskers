@@ -64,3 +64,9 @@ export type MatchResultPopupProps = {
   result: MatchResult | null
   onRetake: () => void
 }
+
+export type ErrorPopupProps = {
+  title: string
+  description?: string
+  onRetry: () => void
+}
